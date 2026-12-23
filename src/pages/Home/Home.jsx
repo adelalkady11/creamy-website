@@ -29,7 +29,7 @@ export default function Home({ onAdd }) {
         <div className="home-hero-container">
           <div className="home-hero-text">
             <span className="home-hero-badge">حلي وعلي</span>
-            <h1>رز بلبن وأم علي وحلويات تفتح النفس</h1>
+            <h1>طعم يفتح النفس </h1>
             <p>
               اختار من المنيو، ضيف اللي نفسك فيه للسلة، وابعت طلبك على
               واتساب في ثواني.
