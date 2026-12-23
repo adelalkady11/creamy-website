@@ -1,0 +1,138 @@
+.menu-page {
+  padding: 48px 0 80px;
+}
+
+.menu-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.menu-header h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.menu-download {
+  background-color: #fff;
+  color: var(--blue);
+  border: 2px solid var(--blue);
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-download:hover {
+  background-color: var(--blue);
+  color: #fff;
+}
+
+.menu-search {
+  background-color: #fff;
+  border-radius: 999px;
+  padding: 6px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 8px 24px rgba(59, 36, 22, 0.08);
+  margin-bottom: 22px;
+}
+
+.menu-search i {
+  color: var(--blue);
+}
+
+.menu-search input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 10px 0;
+  font-family: inherit;
+  font-size: 17px;
+  background: none;
+}
+
+.menu-categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.menu-cat-btn {
+  border: 2px solid var(--blue);
+  background-color: #fff;
+  color: var(--blue);
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.menu-cat-btn.active {
+  background-color: var(--blue);
+  color: #fff;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.menu-empty {
+  text-align: center;
+  font-size: 19px;
+  font-weight: 700;
+  padding: 48px 0;
+}
+
+.menu-addons {
+  margin-top: 64px;
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 8px 24px rgba(59, 36, 22, 0.08);
+}
+
+.menu-addons h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0 0 20px;
+}
+
+.menu-addons-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.menu-addon-chip {
+  background-color: var(--cream);
+  border: 1px solid var(--gold);
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu-header h1 {
+    font-size: 32px;
+  }
+}

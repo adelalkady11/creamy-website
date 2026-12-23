@@ -1,0 +1,32 @@
+.not-found {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 96px 20px;
+  text-align: center;
+}
+
+.not-found h1 {
+  font-size: 84px;
+  font-weight: 800;
+  color: var(--blue);
+  margin: 0 0 12px;
+}
+
+.not-found p {
+  font-size: 19px;
+  margin: 0 0 28px;
+}
+
+.not-found-btn {
+  display: inline-block;
+  background-color: var(--blue);
+  color: #fff;
+  padding: 13px 30px;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.not-found-btn:hover {
+  background-color: var(--blue-dark);
+  color: #fff;
+}
