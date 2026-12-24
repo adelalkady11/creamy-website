@@ -16,6 +16,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: hidden;
   font-family: "Cairo", sans-serif;
   background-color: var(--cream);
   color: var(--chocolate);
