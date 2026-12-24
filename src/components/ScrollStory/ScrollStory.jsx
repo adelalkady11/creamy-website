@@ -4,15 +4,11 @@ import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import Lenis from "lenis"
 import "./ScrollStory.css"
-import { frameData1 } from "./frames-data-1.js"
-import { frameData2 } from "./frames-data-2.js"
-import { frameData3 } from "./frames-data-3.js"
-import { frameData4 } from "./frames-data-4.js"
 
-const frameData = [...frameData1, ...frameData2, ...frameData3, ...frameData4]
 
 const FRAME_COUNT = 144
-const framePath = (index) => frameData[index]
+const framePath = (index) =>
+  `/frames/frame_${String(index + 1).padStart(4, "0")}.webp`
 
 const stages = [
   {
