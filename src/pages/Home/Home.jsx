@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom"
 import { categories, products } from "../../data/menu.js"
 import ProductCard from "../../components/ProductCard/ProductCard.jsx"
+import ScrollStory from "../../components/ScrollStory/ScrollStory.jsx"
 import heroImage from "../../assets/products/rice-pudding.jpg"
 import "./Home.css"
 
@@ -20,6 +21,8 @@ export default function Home({ onAdd }) {
 
   return (
     <>
+      <ScrollStory />
+
       <section className="home-hero">
         <i className="fa-solid fa-ice-cream home-float home-float-1"></i>
         <i className="fa-solid fa-candy-cane home-float home-float-2"></i>
