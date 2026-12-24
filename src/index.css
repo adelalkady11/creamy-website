@@ -93,3 +93,7 @@ button {
   }
 }
 /* Scroll story preview branch */
+
+.page-transition > section:first-child:not(.scroll-story) {
+  padding-top: 120px;
+}

@@ -199,3 +199,22 @@
   .callout-nutella { right: calc(50% + 66px); }
   .callout-qeshta { right: calc(50% + 60px); }
 }
+
+.scroll-stage-1 h2 {
+  animation: scroll-intro-in 1.1s ease 0.25s both;
+}
+
+.scroll-stage-1 p {
+  animation: scroll-intro-in 1.1s ease 0.85s both;
+}
+
+@keyframes scroll-intro-in {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

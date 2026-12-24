@@ -1,9 +1,11 @@
 .site-nav {
-  position: sticky;
+  position: fixed;
   top: 0;
+  right: 0;
+  left: 0;
   z-index: 100;
-  background-color: #fff;
-  box-shadow: 0 2px 12px rgba(59, 36, 22, 0.08);
+  background-color: transparent;
+  pointer-events: none;
 }
 
 .site-nav-container {
@@ -14,6 +16,28 @@
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  pointer-events: none;
+}
+
+.site-nav-logo,
+.site-nav-links,
+.site-nav-cart,
+.site-nav-menu-btn {
+  pointer-events: auto;
+}
+
+.site-nav-logo {
+  background: rgba(253, 242, 225, 0.55);
+  backdrop-filter: blur(10px);
+  border-radius: 999px;
+  padding: 4px 14px;
+}
+
+.site-nav-links {
+  background: rgba(253, 242, 225, 0.55);
+  backdrop-filter: blur(10px);
+  border-radius: 999px;
+  padding: 10px 22px;
 }
 
 .site-nav-logo img {
@@ -74,7 +98,11 @@
 .site-nav-menu-btn {
   display: none;
   border: none;
-  background: none;
+  background: rgba(253, 242, 225, 0.55);
+  backdrop-filter: blur(10px);
+  border-radius: 999px;
+  width: 46px;
+  height: 46px;
   font-size: 24px;
   color: var(--blue-dark);
   cursor: pointer;
@@ -89,10 +117,12 @@
   .site-nav-links {
     display: none;
     position: absolute;
-    top: 100%;
-    right: 0;
-    left: 0;
-    background-color: #fff;
+    top: calc(100% + 6px);
+    right: 16px;
+    left: 16px;
+    border-radius: 20px;
+    background-color: rgba(253, 242, 225, 0.92);
+    backdrop-filter: blur(14px);
     flex-direction: column;
     gap: 0;
     padding: 10px 20px 16px;
